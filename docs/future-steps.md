@@ -1,4 +1,8 @@
-**Add a backend** - Create an API for data storage
+> Superseded for the big picture by [everything-app-plan.md](./everything-app-plan.md)
+> (22nd Sept 2026) — deploy to the laptop, PWA, offline sync, then the remaining
+> five modules. The loose ideas below still stand as a scratchpad.
+
+**Add a backend** - Create an API for data storage ✅ done 14th Aug
 **Write tests** - Add unit tests for components
 
 More in the future:
