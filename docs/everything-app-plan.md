@@ -1,5 +1,11 @@
 # Pulse — the everything-app plan
 
+> **Superseded by [actual-next-steps.md](./actual-next-steps.md)** (20th Dec
+> 2026) where the two disagree — Electron instead of a desktop PWA,
+> local-first in the Obsidian style with a "dumb" sync relay, and home Wi-Fi
+> instead of Tailscale. Much of the reasoning below still stands; that file
+> lists exactly which parts.
+
 Written 22nd September 2026, after a scoping conversation. State when written:
 MVP complete. Three features (tasks, habits, journal), all backend-backed by
 SQLite through the FastAPI API. Runs on `localhost` only — `npm start` on

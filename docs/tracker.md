@@ -87,3 +87,19 @@ Post MVP stuff to do:
 - Add more tests (add component tests too)
 - Can we tweak localhost:8000/docs so that the endpoints are sectioned into habit, journal, todo etc
 - Get playwright MCP to walk through the app
+
+**20th December:**
+It has been a while! I was working on my Stack poker app and this fell behind a bit and was neglected. I re-visited it today as got a wave of motivation and want to continue building it.
+
+I created a new [File](./actual-next-steps.md) file with the plan on where we will be taking this project in the future.
+
+The goal summarised: I want a working version on my phone and laptop, I want to be able to use it as my system for life and it work as I want it too.
+
+I think the goal for now is to get it set up on my laptop and on my phone (even though the features are not all there yet). Once we have that all set up, we can begin making the changes to the app and getting it the way we want.
+
+The plan summarised in my own words:
+- We now have opted for a local-first electron app in the Obsidian style rather than a PWA desktop app
+- We will now have a home-wifi syncing set up rather than using tailscale. This means when you are out and about on your phone for example, it will work fine, and when you get home, you will sync it to the server so that it will update for your desktop
+- For now we will have a PWA app on the phone, when we get the MAC I may use Capacitor to create a proper app version for the phone.
+
+So moving forwards just take a look at [File](./actual-next-steps.md) if you need a refresher on where you are at and then start at phase 0, I recommend creating a new md file for each phase as I go maybe, so that lots of things don't keep getting added to the actual-next-steps file and that file baloons in size to a ridiculous amount.

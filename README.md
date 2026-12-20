@@ -163,6 +163,7 @@ services, the error messages and the specs all follow.
 
 ## Docs
 
+- [`docs/actual-next-steps.md`](docs/actual-next-steps.md) — **start here**: the decisions made and the plan from here on
 - [`docs/architecture.md`](docs/architecture.md) — how it's built and why
 - [`docs/features.md`](docs/features.md) — what's done, what isn't
 - [`docs/mermaid.md`](docs/mermaid.md) — the whole app as one diagram
